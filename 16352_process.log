@@ -1,0 +1,4 @@
+2026-03-04 03:28:43 [SUCCESS] 获取项目: Fork和克隆项目成功
+2026-03-04 03:28:55 [SUCCESS] 阅读代码: Node.js项目，非SKILL项目，支持Streamable-HTTP协议，符合npm合规政策
+2026-03-04 03:29:51 [SUCCESS] 修改配置文件: package.json已修改，包名@iflow-mcp/markacianfrani-mcp-pattern-language，bin key: iflow-mcp_markacianfrani-mcp-pattern-language
+2026-03-04 03:31:06 [SUCCESS] 本地测试: 测试成功，获取到2个工具: get_rules_for_writing_tests, get_rules_for_composing_ui
