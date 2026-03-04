@@ -1,0 +1,45 @@
+# Source files
+*.ts
+!dist/**/*.ts
+src/
+scripts/
+agents/
+instructions/
+resources/
+netlify/
+
+# Build artifacts
+*.map
+*.log
+
+# Project metadata
+.git/
+.github/
+.gitignore
+.gitattributes
+
+# Config files
+tsconfig.json
+netlify.toml
+
+# Process files
+push_info.json
+language.json
+package_name
+16352_process.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+node_modules/
+
+# Test
+*.test.ts
+*.test.js
